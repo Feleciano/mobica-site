@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · mobiCA</title>
+<style>
+:root { color-scheme: light dark; --paper: #f7f6fc; --ink: #1c1b2b; --cover: #2c2e8f; --stitch: #f0a020; --link: #2c2e8f; }
+@media (prefers-color-scheme: dark) { :root { --paper: #11131f; --ink: #e4e3ef; --cover: #22246b; --link: #a9abff; } }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 system-ui, sans-serif; }
+header { background: var(--cover); color: #fff; padding: 1.5rem 1.25rem 0; }
+header p { margin: 0; font-size: 1.25rem; font-weight: 600; }
+header div, main { max-width: 40rem; margin: 0 auto; }
+header div { border-bottom: 2px dashed var(--stitch); padding-bottom: 1rem; }
+header::after { content: ""; display: block; height: .75rem; }
+main { padding: 1rem 1.25rem 3rem; }
+h1 { font-size: 1.6rem; line-height: 1.25; }
+h2 { font-size: 1.15rem; margin-top: 2rem; }
+a { color: var(--link); }
+</style>
+</head>
+<body>
+<header><div><p>mobiCA</p></div></header>
+<main>
+<h1>Privacy policy</h1>
+<p>Last changed: 23 December 2026</p>
+<p>mobiCA is a personal app, made by its developer for their own use. It has no server, no ads and no tracking. The developer receives no data from it.</p>
+<h2>Data on the phone</h2>
+<p>The app stores bank SMS, payments, money received, categories and budgets in an encrypted database on the phone. Android's SMS permission covers all messages, so the app checks the sender first. It doesn't keep messages from anyone other than banks.</p>
+<h2>Data from Google</h2>
+<p>If the weekly backup is turned on, the app asks for permission to use Google Drive (the <code>drive.file</code> permission). With it, mobiCA can only see and change files it made itself. It uses this to:</p>
+<ul>
+<li>create a folder for its backups;</li>
+<li>save an encrypted backup there every week;</li>
+<li>list its own backups and delete the oldest, so that the last eight remain.</li>
+</ul>
+<p>Backups are encrypted on the phone, with a password that only the user knows, before they are sent. The app doesn't read or store anything else from the Google account.</p>
+<p>mobiCA's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>Sharing</h2>
+<p>The app doesn't sell or share data, and doesn't use it for advertising. The encrypted backup goes only to the user's own Google Drive.</p>
+<h2>Stopping and deleting</h2>
+<ul>
+<li>Turn the weekly backup off in the app, under Backup.</li>
+<li>Remove mobiCA's permission in the <a href="https://myaccount.google.com/connections">Google account settings</a>.</li>
+<li>Delete the backups in Google Drive like any other file.</li>
+<li>Uninstalling the app deletes its data from the phone.</li>
+</ul>
+<h2>Questions</h2>
+<p>Use the contact address shown in Google's permission window for mobiCA.</p>
+<p><a href="index.html">About mobiCA</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mobiCA</title>
+<style>
+:root { color-scheme: light dark; --paper: #f7f6fc; --ink: #1c1b2b; --cover: #2c2e8f; --stitch: #f0a020; --link: #2c2e8f; }
+@media (prefers-color-scheme: dark) { :root { --paper: #11131f; --ink: #e4e3ef; --cover: #22246b; --link: #a9abff; } }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 system-ui, sans-serif; }
+header { background: var(--cover); color: #fff; padding: 1.5rem 1.25rem 0; }
+header p { margin: 0; font-size: 1.25rem; font-weight: 600; }
+header div, main { max-width: 40rem; margin: 0 auto; }
+header div { border-bottom: 2px dashed var(--stitch); padding-bottom: 1rem; }
+header::after { content: ""; display: block; height: .75rem; }
+main { padding: 1rem 1.25rem 3rem; }
+h1 { font-size: 1.6rem; line-height: 1.25; }
+h2 { font-size: 1.15rem; margin-top: 2rem; }
+a { color: var(--link); }
+</style>
+</head>
+<body>
+<header><div><p>mobiCA</p></div></header>
+<main>
+<h1>A private app for one person's own spending</h1>
+<p>mobiCA is an Android app that its developer made for personal use. It keeps track of spending, money received and budgets. It isn't offered to the public or in any app store.</p>
+<h2>What it does</h2>
+<ul>
+<li>Reads SMS from banks on the phone and lists the payments in them.</li>
+<li>Sorts payments into categories, compares them with budgets and shows reports.</li>
+<li>If turned on, saves an encrypted backup in the user's own Google Drive every week.</li>
+</ul>
+<h2>Why it asks for Google Drive</h2>
+<p>Only to save those backups and to delete its own old ones. mobiCA can see and change only the files it made itself, never anything else in Drive.</p>
+<p><a href="privacy.html">Privacy policy</a></p>
+</main>
+</body>
+</html>
