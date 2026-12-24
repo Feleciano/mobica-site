@@ -27,11 +27,14 @@ a { color: var(--link); }
 <h2>What it does</h2>
 <ul>
 <li>Reads SMS from banks on the phone and lists the payments in them.</li>
+<li>If turned on, reads bank statement PDFs from the user's own Gmail and compares them with the SMS.</li>
 <li>Sorts payments into categories, compares them with budgets and shows reports.</li>
 <li>If turned on, saves an encrypted backup in the user's own Google Drive every week.</li>
 </ul>
 <h2>Why it asks for Google Drive</h2>
 <p>Only to save those backups and to delete its own old ones. mobiCA can see and change only the files it made itself, never anything else in Drive.</p>
+<h2>Why it asks for Gmail</h2>
+<p>Only to find and read bank statement PDFs, if the user turns that on. The permission is read-only.</p>
 <p><a href="privacy.html">Privacy policy</a></p>
 </main>
 </body>
