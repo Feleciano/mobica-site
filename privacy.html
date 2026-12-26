@@ -26,9 +26,9 @@ a { color: var(--link); }
 <p>Last changed: 26 December 2026</p>
 <p>mobiCA is a personal app, made by its developer for their own use. It has no server, no ads and no tracking. The developer receives no data from it.</p>
 <h2>Data on the phone</h2>
-<p>The app stores bank SMS, payments, money received, categories and budgets in an encrypted database on the phone. Android's SMS permission covers all messages, so the app checks the sender first. It doesn't keep messages from anyone other than banks.</p>
+<p>The app stores bank SMS, payments, money received, categories and budgets in an encrypted database on the phone. Android's SMS permission covers all messages, so the app checks the sender first. It keeps only messages from banks and from EPFO, the provident fund office. From EPFO's messages it keeps the balance, contributions, interest and dates, and the last four digits of the account.</p>
 <p>The app also stores the text of bank statements, encrypted. This includes statement PDFs you choose from your phone's files. PDF passwords are stored encrypted and are never in a backup. The encrypted backups do include the statement text.</p>
-<p>It also stores investments, tax figures and plans, encrypted.</p>
+<p>It also stores investments, tax figures and plans, encrypted. If you add the Annual Information Statement (AIS) from the income tax website, the app keeps its entries too: who reported what, the amounts and the tax deducted. It leaves out your name, address, PAN and full account numbers. The file's password is stored like the PDF passwords.</p>
 <h2>Data from Google</h2>
 <p>If the weekly backup is turned on, the app asks for permission to use Google Drive (the <code>drive.file</code> permission). With it, mobiCA can only see and change files it made itself. It uses this to:</p>
 <ul>
